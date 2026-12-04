@@ -1,9 +1,9 @@
 {
-  "campaign": "LKQ PQC Hunter (Beijing Langkong Quantum Technology Co., Ltd.) — TII Track-2 McEliece World-First Key Recovery (53 Verified Keys)",
-  "organization": "Beijing Langkong Quantum Technology Co., Ltd. (北京朗空量子科技有限公司)",
+  "campaign": "LKQ PQC Hunter (Beijing Langkong Quantum Technology Co., Ltd.) \u2014 TII Track-2 McEliece World-First Key Recovery (53 Verified Keys)",
+  "organization": "Beijing Langkong Quantum Technology Co., Ltd. (\u5317\u4eac\u6717\u7a7a\u91cf\u5b50\u79d1\u6280\u6709\u9650\u516c\u53f8)",
   "author": "Rui Liu (16345670@qq.com)",
   "tool": "LKQ PQC Hunter (pqc-hunter)",
-  "generated_at": "2026-12-04T11:25:00+08:00",
+  "generated_at": "2026-12-04T21:26:00+08:00",
   "upstream_public_keys_repo": "https://github.com/ElenaKirshanova/tii_decoding_challenge",
   "witnesses": [
     {
@@ -694,6 +694,45 @@
       "sk_file": "witnesses/sk_McEliece_198.txt",
       "pk_sha256": "c8db510adb4f26bfdf9a0314b7d3322005cb2134cf0144e492f4fa061ff58a78",
       "sk_sha256": "07978c036c0fc9b07220f9235d69b3f74cb89b34626fc92cce9b5e82b0af82fb"
+    },
+    {
+      "sec": 76,
+      "status": "world-first-verified",
+      "n": 60,
+      "k": 18,
+      "m": 6,
+      "t": 7,
+      "mt": 42,
+      "pk_file": "pk_McEliece_76.txt",
+      "sk_file": "witnesses/sk_McEliece_76.txt",
+      "pk_sha256": "679902862cac7ac753979ab8de826f689343166f3bcaee0f8ae0b3bebb712fc2",
+      "sk_sha256": "8b2cceafdc8063a5d289630b9a3a8425424942a4c7166b7668823167e46a44d8"
+    },
+    {
+      "sec": 78,
+      "status": "world-first-verified",
+      "n": 61,
+      "k": 13,
+      "m": 6,
+      "t": 8,
+      "mt": 48,
+      "pk_file": "pk_McEliece_78.txt",
+      "sk_file": "witnesses/sk_McEliece_78.txt",
+      "pk_sha256": "6af1896ddc31e81fc44805cef75b52d37130cce0faf2ed894caeae2853145860",
+      "sk_sha256": "9136755af3953416f04c0d70a4c40331478e8bd7631d7e8412e1b7d20a3083f2"
+    },
+    {
+      "sec": 82,
+      "status": "world-first-verified",
+      "n": 60,
+      "k": 12,
+      "m": 6,
+      "t": 8,
+      "mt": 48,
+      "pk_file": "pk_McEliece_82.txt",
+      "sk_file": "witnesses/sk_McEliece_82.txt",
+      "pk_sha256": "ef6b517b1a0405a867f796312f00da7e3bf18e22beec82c2be2b5f94af278b33",
+      "sk_sha256": "2e6c8afea8e3b7851b7564e53818847124c2038ede475865c59bc0540d67f7eb"
     }
   ]
 }
