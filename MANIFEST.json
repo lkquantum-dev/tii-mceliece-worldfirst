@@ -3,7 +3,7 @@
   "organization": "Beijing Langkong Quantum Technology Co., Ltd. (\u5317\u4eac\u6717\u7a7a\u91cf\u5b50\u79d1\u6280\u6709\u9650\u516c\u53f8)",
   "author": "Rui Liu (16345670@qq.com)",
   "tool": "LKQ PQC Hunter (pqc-hunter)",
-  "generated_at": "2026-12-04T21:26:00+08:00",
+  "generated_at": "2026-12-05T00:18:30+08:00",
   "upstream_public_keys_repo": "https://github.com/ElenaKirshanova/tii_decoding_challenge",
   "witnesses": [
     {
@@ -733,6 +733,19 @@
       "sk_file": "witnesses/sk_McEliece_82.txt",
       "pk_sha256": "ef6b517b1a0405a867f796312f00da7e3bf18e22beec82c2be2b5f94af278b33",
       "sk_sha256": "2e6c8afea8e3b7851b7564e53818847124c2038ede475865c59bc0540d67f7eb"
+    },
+    {
+      "sec": 169,
+      "status": "world-first-verified",
+      "n": 94,
+      "k": 45,
+      "m": 7,
+      "t": 7,
+      "mt": 49,
+      "pk_file": "pk_McEliece_169.txt",
+      "sk_file": "witnesses/sk_McEliece_169.txt",
+      "pk_sha256": "0a182b867040ad013d5563d37da32459d0bcca0b0d0a2999dd2d137f1d874577",
+      "sk_sha256": "a269c3ad337812ee4a83174bc581893a1d896bfd4f2ab20cf9e7518e2d5b3c61"
     }
   ]
 }
