@@ -127,16 +127,16 @@ python3 verify_all.py
 ```bash
 git clone https://github.com/ElenaKirshanova/tii_decoding_challenge /tmp/tii_repo
 cd /tmp/tii_repo
-for sec in 231 211 204 174 184 176 167 214 140 155 154 137 131 117 104 99 81 80 79 77 74 73 72 70 41 43 44 45 46 47 48 49 50 51 52 53 55 57 58 59 60 63 65 66 68 69 121 145 163 150 71 106 198; do
+for sec in 231 211 204 174 184 176 167 214 140 155 154 137 131 117 104 99 81 80 79 77 74 73 72 70 41 43 44 45 46 47 48 49 50 51 52 53 55 57 58 59 60 63 65 66 68 69 121 145 163 150 71 106 198 76 78 82 169 141; do
   sage check_solution_track2.sage "$sec" "/path/to/tii-mceliece-worldfirst/witnesses/sk_McEliece_${sec}.txt"
 done
-# 全部 53 题均输出 1
+# 全部 58 题均输出 1
 ```
 
 ---
 
 ## 四、公开优先权记录与致谢
 
-- **公开登记**：全部 53 项结果已同步提交至 TII 官方挑战跟踪 Issue：[`ElenaKirshanova/tii_decoding_challenge#1`](https://github.com/ElenaKirshanova/tii_decoding_challenge/issues/1)。
-- **学术预印本**：首批 8 项成果技术报告已向 IACR Cryptology ePrint Archive 递交（接收编号 `xxxx/113699`）；覆盖 53 项全量成果的合并技术报告已完成定稿，正准备进一步向 ePrint 递交更新。
+- **公开登记**：全部 58 项结果已同步提交至 TII 官方挑战跟踪 Issue：[`ElenaKirshanova/tii_decoding_challenge#1`](https://github.com/ElenaKirshanova/tii_decoding_challenge/issues/1)。
+- **学术预印本**：首批 8 项成果技术报告已向 IACR Cryptology ePrint Archive 递交（接收编号 `xxxx/113699`）；覆盖 58 项全量成果的合并技术报告持续同步更新中。
 - **挑战来源致谢**：感谢 TII（Elena Kirshanova, Andre Esser 等）构建并维护公开透明的 [`ElenaKirshanova/tii_decoding_challenge`](https://github.com/ElenaKirshanova/tii_decoding_challenge) 评测基准与验真规范。
