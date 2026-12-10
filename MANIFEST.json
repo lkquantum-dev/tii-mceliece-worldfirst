@@ -1,9 +1,9 @@
 {
-  "campaign": "LKQ PQC Hunter (Beijing Langkong Quantum Technology Co., Ltd.) \u2014 TII Track-2 McEliece World-First Key Recovery (58 Verified Keys)",
+  "campaign": "LKQ PQC Hunter (Beijing Langkong Quantum Technology Co., Ltd.) \u2014 TII Track-2 McEliece World-First Key Recovery (59 Verified Keys)",
   "organization": "Beijing Langkong Quantum Technology Co., Ltd. (\u5317\u4eac\u6717\u7a7a\u91cf\u5b50\u79d1\u6280\u6709\u9650\u516c\u53f8)",
   "author": "Rui Liu (16345670@qq.com)",
   "tool": "LKQ PQC Hunter (pqc-hunter)",
-  "generated_at": "2026-12-05T03:05:00+08:00",
+  "generated_at": "2026-12-11T00:25:00+08:00",
   "upstream_public_keys_repo": "https://github.com/ElenaKirshanova/tii_decoding_challenge",
   "witnesses": [
     {
@@ -759,6 +759,19 @@
       "sk_file": "witnesses/sk_McEliece_141.txt",
       "pk_sha256": "0ae592d99f13084b0656fab7b24c14e588aafc3e3225635d642bdb1bd8314fc9",
       "sk_sha256": "4768dd613861bb797ac59a403408bbe71bf485b23c434ddb6a74d826334f4195"
+    },
+    {
+      "sec": 148,
+      "status": "world-first-verified",
+      "n": 256,
+      "k": 128,
+      "m": 8,
+      "t": 16,
+      "mt": 128,
+      "pk_file": "pk_McEliece_148.txt",
+      "sk_file": "witnesses/sk_McEliece_148.txt",
+      "pk_sha256": "1f703b9b9b2e91a0841553e0d7e5f73ee59b7d5a1d033643907c45df2d89288d",
+      "sk_sha256": "32ccfd01f3f1c16ed2434682fbe6fb118d47dd26610d00a100b1035152f718a9"
     }
   ]
 }

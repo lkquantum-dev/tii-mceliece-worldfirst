@@ -1,6 +1,6 @@
 # TII McEliece Track-2 World-First Key Recovery Witnesses — LKQ PQC Hunter
 
-本仓库公开归档由 **北京朗空量子科技有限公司（Beijing Langkong Quantum Technology Co., Ltd.）** 自主研发的自动化后量子密码分析平台 **LKQ PQC Hunter** 完成并经独立复核通过的 **58 份 TII McEliece Challenge Track 2 全球首破等价私钥见证**（标准双行 `(g, L)` 格式，与官方 `check_solution_track2.sage` 逐字节兼容）。
+本仓库公开归档由 **北京朗空量子科技有限公司（Beijing Langkong Quantum Technology Co., Ltd.）** 自主研发的自动化后量子密码分析平台 **LKQ PQC Hunter** 完成并经独立复核通过的 **59 份 TII McEliece Challenge Track 2 全球首破等价私钥见证**（标准双行 `(g, L)` 格式，与官方 `check_solution_track2.sage` 逐字节兼容）。
 
 - **完成机构 / 平台**：北京朗空量子科技有限公司（Beijing Langkong Quantum Technology Co., Ltd.）· **LKQ PQC Hunter**
 - **作者与联系**：Rui Liu（刘锐） · `16345670@qq.com`
@@ -10,11 +10,11 @@
 
 ---
 
-## 一、总览与参数档位覆盖（58 / 58 独立验真）
+## 一、总览与参数档位覆盖（59 / 59 独立验真）
 
-经交叉核对 TII 官方 204 道 Track-2 挑战实例与全球既往公开已解仓库，本仓库收录的 **58 道**实例均为全球首次公开恢复等价私钥（零重叠），使官方 204 道挑战的全球累计破译总数达到 **`155 / 204`（76.0%）**，并将官方全部 `4 / 4` 道 `GF(2^5)`、`22 / 22` 道 `GF(2^6)`（`t = 2..8`）以及 **`GF(2^7), t ≤ 7` 全档位 100% 彻底清零**。
+经交叉核对 TII 官方 204 道 Track-2 挑战实例与全球既往公开已解仓库，本仓库收录的 **59 道**实例均为全球首次公开恢复等价私钥（零重叠），使官方 204 道挑战的全球累计破译总数达到 **`156 / 204`（76.5%）**，并将官方全部 `4 / 4` 道 `GF(2^5)`、`22 / 22` 道 `GF(2^6)`（`t = 2..8`）以及 **`GF(2^7), t ≤ 7` 全档位 100% 彻底清零**。
 
-覆盖 `GF(2^5)` 至 `GF(2^10)` 共 **19 个 `(m, t)` 参数档位**，其中包括 **5 个此前全球 0% 破获档位**的历史性首破（`GF(2^6), t=6` 的 `TII-71`、`GF(2^6), t=7` 的 `TII-76`、`GF(2^6), t=8` 的 `TII-78 / 82`、`GF(2^8), t=15` 的 `TII-140 / 155 / 198`、`GF(2^10), t=13` 的 `TII-214`）：
+覆盖 `GF(2^5)` 至 `GF(2^10)` 共 **20 个 `(m, t)` 参数档位**，其中包括 **6 个此前全球 0% 破获档位**的历史性首破（`GF(2^6), t=6` 的 `TII-71`、`GF(2^6), t=7` 的 `TII-76`、`GF(2^6), t=8` 的 `TII-78 / 82`、`GF(2^8), t=15` 的 `TII-140 / 155 / 198`、`GF(2^8), t=16` 的 `TII-148`、`GF(2^10), t=13` 的 `TII-214`）：
 
 | 扩域 $\mathbb{F}_{2^m}$ | 纠错能力 $t$ | 校验维数 $mt$ | 本次首破题数 | 实例编号 | 里程碑说明 |
 |---:|---:|---:|---:|---|---|
@@ -34,13 +34,14 @@
 | `GF(2^7)` | `10` | `70` | **1** | `TII-106` | 全球未破官方实例 |
 | `GF(2^8)` | `5` | `40` | **1** | `TII-70` | 全球未破官方实例 |
 | `GF(2^8)` | `15` | `120` | **3** | `TII-140`, `TII-155`, `TII-198` | 此前全球 0/25 破获档位首破 |
+| `GF(2^8)` | `16` | `128` | **1** | `TII-148` | **此前全球 0% 破获档位首破**（`297.6M` 变量 `Sym^5` 纯 `deg2` BMMA + AVX-512 Additive-FFT BW） |
 | `GF(2^9)` | `16` | `144` | **3** | `TII-167`, `TII-176`, `TII-184` | 全球未破官方实例 |
 | `GF(2^10)` | `12` | `120` | **4** | `TII-174`, `TII-204`, `TII-211`, `TII-231` | 全球未破官方实例 |
 | `GF(2^10)` | `13` | `130` | **1** | `TII-214` | 此前全球 0% 破获最高阶档位首破 |
 
 ---
 
-## 二、58 份全球首破私钥见证清册（参数 & 精确 SHA-256）
+## 二、59 份全球首破私钥见证清册（参数 & 精确 SHA-256）
 
 每份见证文件均存放于 `witnesses/sk_McEliece_<sec>.txt`，并同时给出对应的官方公钥 `pk_McEliece_<sec>.txt` 与恢复私钥的完整 SHA-256 摘要，便于第三方独立核验：
 
@@ -104,12 +105,13 @@
 | 56 | **`TII-82`** *(`GF(2^6)` 22/22 清零，全球 `153/204 = 75.0%`)* | `(60, 6, 8, 48, 12)` | [`sk_McEliece_82.txt`](./witnesses/sk_McEliece_82.txt) | **PASS (`1`)** | `pk`: `ef6b517b1a0405a867f796312f00da7e3bf18e22beec82c2be2b5f94af278b33`<br>`sk`: `2e6c8afea8e3b7851b7564e53818847124c2038ede475865c59bc0540d67f7eb` |
 | 57 | **`TII-169`** *(首创 `deg2+deg3` `Sym^5`，清零 `GF(2^7), t=7`)* | `(94, 7, 7, 49, 45)` | [`sk_McEliece_169.txt`](./witnesses/sk_McEliece_169.txt) | **PASS (`1`)** | `pk`: `0a182b867040ad013d5563d37da32459d0bcca0b0d0a2999dd2d137f1d874577`<br>`sk`: `a269c3ad337812ee4a83174bc581893a1d896bfd4f2ab20cf9e7518e2d5b3c61` |
 | 58 | **`TII-141`** *(`28.99M` 变量 `Sym^6` BW，低码率 `m=7, t=9`)* | `(114, 7, 9, 63, 51)` | [`sk_McEliece_141.txt`](./witnesses/sk_McEliece_141.txt) | **PASS (`1`)** | `pk`: `0ae592d99f13084b0656fab7b24c14e588aafc3e3225635d642bdb1bd8314fc9`<br>`sk`: `4768dd613861bb797ac59a403408bbe71bf485b23c434ddb6a74d826334f4195` |
+| 59 | **`TII-148`** *(首破 `m=8, t=16`，`297.6M` 变量 `Sym^5` 纯 `deg2` BMMA + AVX-512 BW)* | `(256, 8, 16, 128, 128)` | [`sk_McEliece_148.txt`](./witnesses/sk_McEliece_148.txt) | **PASS (`1`)** | `pk`: `1f703b9b9b2e91a0841553e0d7e5f73ee59b7d5a1d033643907c45df2d89288d`<br>`sk`: `32ccfd01f3f1c16ed2434682fbe6fb118d47dd26610d00a100b1035152f718a9` |
 
 ---
 
 ## 三、一键独立验真（零依赖 Python 3 / 官方 SageMath）
 
-### 方法 1：零依赖纯 Python 3 全量复核（推荐，自动验真全部 58/58 份见证）
+### 方法 1：零依赖纯 Python 3 全量复核（推荐，自动验真全部 59/59 份见证）
 
 ```bash
 python3 verify_all.py
@@ -127,16 +129,16 @@ python3 verify_all.py
 ```bash
 git clone https://github.com/ElenaKirshanova/tii_decoding_challenge /tmp/tii_repo
 cd /tmp/tii_repo
-for sec in 231 211 204 174 184 176 167 214 140 155 154 137 131 117 104 99 81 80 79 77 74 73 72 70 41 43 44 45 46 47 48 49 50 51 52 53 55 57 58 59 60 63 65 66 68 69 121 145 163 150 71 106 198 76 78 82 169 141; do
+for sec in 231 211 204 174 184 176 167 214 140 155 154 137 131 117 104 99 81 80 79 77 74 73 72 70 41 43 44 45 46 47 48 49 50 51 52 53 55 57 58 59 60 63 65 66 68 69 121 145 163 150 71 106 198 76 78 82 169 141 148; do
   sage check_solution_track2.sage "$sec" "/path/to/tii-mceliece-worldfirst/witnesses/sk_McEliece_${sec}.txt"
 done
-# 全部 58 题均输出 1
+# 全部 59 题均输出 1
 ```
 
 ---
 
 ## 四、公开优先权记录与致谢
 
-- **公开登记**：全部 58 项结果已同步提交至 TII 官方挑战跟踪 Issue：[`ElenaKirshanova/tii_decoding_challenge#1`](https://github.com/ElenaKirshanova/tii_decoding_challenge/issues/1)。
-- **学术预印本**：首批 8 项成果技术报告已向 IACR Cryptology ePrint Archive 递交（接收编号 `xxxx/113699`）；覆盖 58 项全量成果的合并技术报告持续同步更新中。
+- **公开登记**：全部 59 项结果已同步提交至 TII 官方挑战跟踪 Issue：[`ElenaKirshanova/tii_decoding_challenge#1`](https://github.com/ElenaKirshanova/tii_decoding_challenge/issues/1)。
+- **学术预印本**：首批 8 项成果技术报告已向 IACR Cryptology ePrint Archive 递交（接收编号 `xxxx/113699`）；覆盖 59 项全量成果的合并技术报告持续同步更新中。
 - **挑战来源致谢**：感谢 TII（Elena Kirshanova, Andre Esser 等）构建并维护公开透明的 [`ElenaKirshanova/tii_decoding_challenge`](https://github.com/ElenaKirshanova/tii_decoding_challenge) 评测基准与验真规范。
