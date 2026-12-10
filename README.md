@@ -5,6 +5,7 @@
 - **完成机构 / 平台**：北京朗空量子科技有限公司（Beijing Langkong Quantum Technology Co., Ltd.）· **LKQ PQC Hunter**
 - **作者与联系**：Rui Liu（刘锐） · `16345670@qq.com`
 - **官方挑战登记**：https://github.com/ElenaKirshanova/tii_decoding_challenge/issues/1
+- **代数理论预印本（Zenodo DOI）**：[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25068503.svg)](https://doi.org/10.5281/zenodo.25068503) *Algebraic Key Recovery for Underdetermined Binary Goppa Codes: Symmetric Rank-1 Support-Minors, Kruskal-Katona Pivot Folding, and Characteristic-2 Cubic Polar Annihilators*（[`10.5281/zenodo.25068503`](https://doi.org/10.5281/zenodo.25068503)）
 
 > **安全边界声明**：本仓库见证针对 TII Track-2 学术挑战参数（`m ∈ {5, 6, 7, 8, 9, 10}`, `t ∈ [2, 16]`, `mt ∈ [10, 144]`），用于检验编码密码学公开挑战的实际安全边界，**不构成**对 NIST 标准化/候选级 Classic McEliece 生产参数（`m ≥ 12, t ≥ 64, mt ≥ 768`）的实际攻破。
 
@@ -157,5 +158,6 @@ python3 verify_all.py --pk /path/to/pk_McEliece_148.txt --sk reproductions/sk_Mc
 
 - **公开登记**：全部 59 项全球首破结果已同步提交至 TII 官方挑战跟踪 Issue：[`ElenaKirshanova/tii_decoding_challenge#1`](https://github.com/ElenaKirshanova/tii_decoding_challenge/issues/1)。
 - **学术方法致谢**：`TII-173` 采用的无平方六次 Holdout/Hermite 精确 `L_star` 压缩与图铅笔定位子恢复架构建立在 Markku-Juhani O. Saarinen 的 Two-Anchor Holdout/Hermite 工作（[`ePrint 2026/1986`](https://eprint.iacr.org/2026/1986)，MIT 许可 `tii254-artifact`）、Ghoshal–Ishai–Jain–Sun（`ePrint 2026/1630`）与 Vedenev（`ePrint 2026/1747`）之上，结合本平台自研的无矩阵 GPU Block Wiedemann / AVX-512 `lingen` 与低秩商空间零外部点 GCD 终结器实现。
-- **学术预印本**：首批 8 项成果技术报告已向 IACR Cryptology ePrint Archive 递交（接收编号 `xxxx/113699`）；覆盖 59 项全量成果的合并技术报告持续同步更新中。
+- **学术预印本与引用（Zenodo 永久 DOI）**：欠定体制二元 Goppa 码代数密钥恢复理论长文已公开归档于 Zenodo（Version DOI: [`10.5281/zenodo.25068503`](https://doi.org/10.5281/zenodo.25068503)；全版本通用 Concept DOI: [`10.5281/zenodo.25068502`](https://doi.org/10.5281/zenodo.25068502)）：
+  > Rui Liu, *Algebraic Key Recovery for Underdetermined Binary Goppa Codes: Symmetric Rank-1 Support-Minors, Kruskal-Katona Pivot Folding, and Characteristic-2 Cubic Polar Annihilators*, Zenodo, Dec. 2026, https://doi.org/10.5281/zenodo.25068503.
 - **挑战来源致谢**：感谢 TII（Elena Kirshanova, Andre Esser 等）构建并维护公开透明的 [`ElenaKirshanova/tii_decoding_challenge`](https://github.com/ElenaKirshanova/tii_decoding_challenge) 评测基准与验真规范。
